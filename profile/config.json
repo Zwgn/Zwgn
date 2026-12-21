@@ -2,7 +2,7 @@
   "username": "Zwgn",
   "name": "ZWGN",
   "role": "Full stack developer who builds cinematic portfolio sites",
-  "location": "Jakarta, Indonesia",
+  "location": "Vietnam",
   "photo": "profile/profile.png",
   "about": [
     {
@@ -73,7 +73,7 @@
   "links": [
     {
       "label": "Instagram",
-      "url": "https://instagram.com/zwgn",
+      "url": "https://instagram.com/_dgw.ibtr",
       "icon": "instagram"
     },
     {
@@ -82,13 +82,8 @@
       "icon": "github"
     },
     {
-      "label": "LinkedIn",
-      "url": "https://linkedin.com/in/zwgn",
-      "icon": "linkedin"
-    },
-    {
       "label": "Email",
-      "url": "mailto:hello@zwgn.dev",
+      "url": "mailto:btdungithy05@gmail.com",
       "icon": "mail"
     }
   ]
