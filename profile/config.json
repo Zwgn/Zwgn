@@ -1,0 +1,95 @@
+{
+  "username": "Zwgn",
+  "name": "ZWGN",
+  "role": "Full stack developer who builds cinematic portfolio sites",
+  "location": "Jakarta, Indonesia",
+  "photo": "profile/profile.png",
+  "about": [
+    {
+      "message": "feat: building animated SVG profile cards",
+      "date": "today"
+    },
+    {
+      "message": "chore: learning shader pipelines and WebGPU",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched interactive 3D portfolio",
+      "date": "last month"
+    },
+    {
+      "message": "init: started coding journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Three.js",
+    "PostgreSQL",
+    "Prisma",
+    "Docker",
+    "Git",
+    "Figma",
+    "Python",
+    "Rust",
+    "Linux",
+    "Vercel"
+  ],
+  "projects": [
+    {
+      "name": "cinefoil",
+      "url": "https://github.com/Zwgn/cinefoil",
+      "description": "Cinematic portfolio engine with scroll-driven WebGL transitions.",
+      "language": "TypeScript",
+      "tags": ["webgl", "motion", "portfolio"]
+    },
+    {
+      "name": "grid-forge",
+      "url": "https://github.com/Zwgn/grid-forge",
+      "description": "Zero-dependency SVG generator for contribution-style graphics.",
+      "language": "JavaScript",
+      "tags": ["svg", "node", "cli"]
+    },
+    {
+      "name": "monolith-ui",
+      "url": "https://github.com/Zwgn/monolith-ui",
+      "description": "Minimalist brutalist component primitives for modern web apps.",
+      "language": "TypeScript",
+      "tags": ["ui", "design-system", "a11y"]
+    },
+    {
+      "name": "pulse-metrics",
+      "url": "https://github.com/Zwgn/pulse-metrics",
+      "description": "Lightweight telemetry collector and terminal dashboard.",
+      "language": "Rust",
+      "tags": ["cli", "telemetry", "tui"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/zwgn",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Zwgn",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/zwgn",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:hello@zwgn.dev",
+      "icon": "mail"
+    }
+  ]
+}

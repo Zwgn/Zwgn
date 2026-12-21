@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Cards Preview</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+    }
+    .bar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding: 12px 24px;
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+    }
+    button {
+      padding: 6px 14px;
+      border-radius: 6px;
+      border: 1px solid #30363d;
+      background: #21262d;
+      color: #c9d1d9;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    button.active {
+      background: #e1141a;
+      border-color: #e1141a;
+      color: #fff;
+    }
+    .readme {
+      max-width: 896px;
+      margin: 32px auto;
+      padding: 32px;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+      background: #0d1117;
+    }
+    body.light {
+      background: #f6f8fa;
+      color: #24292f;
+    }
+    body.light .readme {
+      background: #ffffff;
+      border-color: #d0d7de;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .w-100 { width: 100%; }
+    .w-49 { width: 49%; }
+    .w-23 { width: 23.5%; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body class="dark">
+  <div class="bar">
+    <strong>GitHub README Preview (896px)</strong>
+    <button id="btn-dark" class="active" onclick="setTheme('dark')">Dark</button>
+    <button id="btn-light" onclick="setTheme('light')">Light</button>
+  </div>
+  <div class="readme" id="readme"></div>
+  <script>
+    function render(theme) {
+      const card = (name, cls) => `<div class="${cls}"><img src="cards/${name}-${theme}.svg" alt="${name}"></div>`;
+      document.getElementById('readme').innerHTML = `
+        <div class="row">${card('header', 'w-100')}</div>
+        <div class="row">${card('about', 'w-100')}</div>
+        <div class="row">${card('stack', 'w-100')}</div>
+        <div class="row">${card('stats', 'w-49')}${card('languages', 'w-49')}</div>
+        <div class="row">${card('streak', 'w-100')}</div>
+        <div class="row">${card('projects-heading', 'w-100')}</div>
+        <div class="row">${card('project-0', 'w-49')}${card('project-1', 'w-49')}</div>
+        <div class="row">${card('project-2', 'w-49')}${card('project-3', 'w-49')}</div>
+        <div class="row">${card('link-0', 'w-23')}${card('link-1', 'w-23')}${card('link-2', 'w-23')}${card('link-3', 'w-23')}</div>
+        <div class="row">${card('footer', 'w-100')}</div>
+      `;
+    }
+    function setTheme(theme) {
+      document.body.className = theme;
+      document.getElementById('btn-dark').classList.toggle('active', theme === 'dark');
+      document.getElementById('btn-light').classList.toggle('active', theme === 'light');
+      render(theme);
+    }
+    render('dark');
+  </script>
+</body>
+</html>
